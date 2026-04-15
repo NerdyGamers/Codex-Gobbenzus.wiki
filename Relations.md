@@ -1,5 +1,7 @@
 # Relations with Other Orkoids
 
+Goboidz occupy a distinct social niche inside the wider Orkoid ecosystem, balancing utility, mockery, and strategic dependence.
+
 > *"Dey'z big, dey'z loud, dey'z predictable. Perfect. We love 'em."*
 
 ---

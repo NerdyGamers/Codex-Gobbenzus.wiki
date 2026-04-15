@@ -2,6 +2,8 @@
 
 > *"We'z just gonna… borrow yer tank fer a bit, see? Nuthin' bad… probably."*
 
+![Goboid strike crew lineup in an industrial underhive](https://raw.githubusercontent.com/NerdyGamers/Codex-Gobbenzus/main/img/goboid-home-squad-01.png)
+
 Welcome to the **Codex Gobbenzus** — the official lore repository for the **Gobbenz**, also known as *Gob-Gobz* or *Gobz*.
 
 The Gobbenz are a wiry, hyper-agile Orkoid subspecies that broke away from the main greenskin stock millions of years ago. Where Orks are hammers, Gobz are the rusty nails hiding in the dark — waiting for the funniest possible moment to strike.
@@ -21,6 +23,10 @@ The Gobbenz are a wiry, hyper-agile Orkoid subspecies that broke away from the m
 | [[Notable-Pranks]] | The greatest hits — prank tallies of legend |
 | [[Clans-and-Warbands]] | Sub-strains, notable clans, and warbands |
 | [[Relations]] | How Gobz see Orks, Gretchin, Snotlings, and Squigs |
+| [[Lore-Development-Workflow]] | Workflow for expanding canon safely and consistently |
+| [[Visual-Asset-Placement-Guide]] | Where to place images for strongest lore impact |
+| [[Goboid-Lifecycle-and-Castes]] | Growth stages and specialist social castes |
+| [[Raid-Doctrines-by-Theater]] | How Goboidz fight across different war zones |
 
 ---
 

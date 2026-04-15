@@ -1,5 +1,7 @@
 # Notable Pranks
 
+These incidents record how Goboidz turn pranks into battlefield doctrine and social status.
+
 > *"Dese ain't just laughs. Dey'z holy acts. Every good prank makes da WAAAGH grin a little wider."*
 
 ---

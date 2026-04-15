@@ -1,5 +1,7 @@
 # Psychology & Origins
 
+Goboid psychology centers on ritualized cunning, social prank prestige, and adaptive survival as an Orkoid offshoot.
+
 ---
 
 ## Psychology & Mentality

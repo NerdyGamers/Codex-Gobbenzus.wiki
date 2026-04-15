@@ -1,5 +1,7 @@
 # Biology & Physiology
 
+This entry describes Goboidz as a distinct Orkoid offshoot adapted for agility, confinement, and sabotage.
+
 ---
 
 ## Morphology

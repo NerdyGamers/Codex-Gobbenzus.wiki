@@ -1,5 +1,7 @@
 # Language & Religion
 
+![Goboid runescribe studying glyph tablets and mushroom-lit doctrine](https://raw.githubusercontent.com/NerdyGamers/Codex-Gobbenzus/main/img/goboid-language-shroom-scribe-01.png)
+
 ---
 
 ## Language & Speech

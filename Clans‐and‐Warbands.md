@@ -1,5 +1,7 @@
 # Clans & Warbands
 
+Goboidz organize into fluid warband structures that prioritize specialization, cunning, and theater-specific sabotage.
+
 ---
 
 ## Sub-Strains

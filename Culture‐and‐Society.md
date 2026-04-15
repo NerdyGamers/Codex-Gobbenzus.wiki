@@ -1,5 +1,7 @@
 # Culture & Society
 
+![Goboid tinkering circle maintaining weapons and explosive craft](https://raw.githubusercontent.com/NerdyGamers/Codex-Gobbenzus/main/img/goboid-culture-workshop-01.png)
+
 ---
 
 ## WAAAGH Philosophy

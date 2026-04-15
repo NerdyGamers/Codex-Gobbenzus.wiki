@@ -1,5 +1,7 @@
 # Speech Patterns & Dialects
 
+Goboid speech diverges from baseline Ork talk through speed, jitter rhythm, coded laughter, and sabotage-ready signal phrases.
+
 > *"Krik-krik-krik! Ya hear dat? Dat's da sound of yer defense fallin' apart, big lad! Hee-hee-hee!"*
 
 ---

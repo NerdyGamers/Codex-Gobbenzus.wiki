@@ -1,5 +1,7 @@
 # Gobbenz Dictionary
 
+This glossary documents Goboid speech forms, including Gobz dialect words and ritual sabotage terminology.
+
 > *"Ya gotta learn da words if ya wanna understand da prank, yeah? Hee-hee-hee!"*
 
 ---

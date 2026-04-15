@@ -1,5 +1,7 @@
 # Overview
 
+Goboidz are a distinct Orkoid evolutionary branch shaped by confined habitats, sabotage culture, and hyper-agile warcraft.
+
 *Orkoid Subspecies — Orkoides gobbinus skitterisS*
 *Also known as: Gob-Gobz, Gobz*
 

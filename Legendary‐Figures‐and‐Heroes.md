@@ -1,5 +1,7 @@
 # Legendary Figures & Heroes
 
+![Cyber-eyed Goboid war hero portrait for legendary roster](https://raw.githubusercontent.com/NerdyGamers/Codex-Gobbenzus/main/img/goboid-hero-cyboss-01.png)
+
 ---
 
 ## The Hall of Kunnin'

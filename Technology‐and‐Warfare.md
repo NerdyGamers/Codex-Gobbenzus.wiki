@@ -1,5 +1,7 @@
 # Technology & Warfare
 
+![Goboid bombwright assembling improvised demolition ordnance](https://raw.githubusercontent.com/NerdyGamers/Codex-Gobbenzus/main/img/goboid-tech-bombwright-01.png)
+
 ---
 
 ## Signature Weapons
